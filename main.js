@@ -5,7 +5,7 @@ fetch('data.json')
 .then(data => {
     hofData = data;
 });
-
+readURI();
 window.addEventListener('hashChange', () => {
     readURI();
 });
