@@ -18,6 +18,7 @@ function readURI() {
         if (game === id) {
             const radio = document.getElementById(id);
             radio.checked = true;
+            console.log(hofData);
             buildHofTable();
             //radio.dispatchEvent(new Event('input', { bubbles: true }));
         }
