@@ -11,7 +11,10 @@ window.addEventListener('hashChange', () => {
 });
 
 function readURI() {
-    const params = new URLSearchParams(window.location.hash.substring(1));
+    const params = new URLSearchParams(window.location.search);
+    for (const p of params) {
+        console.log(p);
+    }
 
     const game = params.get('game');
     ['little_emerald', 'mini_moon', 'ultra_small_sun', 'firered_omega_lowercase'].forEach(id => {
