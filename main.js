@@ -5,23 +5,21 @@ fetch('data.json')
 .then(data => {
     hofData = data;
 });
-readURI();
-window.addEventListener('hashChange', () => {
+
+window.addEventListener('load', () => {
     readURI();
 });
 
 function readURI() {
     const params = new URLSearchParams(window.location.search);
-    for (const p of params) {
-        console.log(p);
-    }
 
     const game = params.get('game');
     ['little_emerald', 'mini_moon', 'ultra_small_sun', 'firered_omega_lowercase'].forEach(id => {
         if (game === id) {
             const radio = document.getElementById(id);
             radio.checked = true;
-            radio.dispatchEvent(new Event('input', { bubbles: true }));
+            buildHofTable();
+            //radio.dispatchEvent(new Event('input', { bubbles: true }));
         }
     });
 
@@ -30,7 +28,8 @@ function readURI() {
         if (type === id) {
             const radio = document.getElementById(id);
             radio.checked = true;
-            radio.dispatchEvent(new Event('input', { bubbles: true }));
+            buildHofTable();
+            //radio.dispatchEvent(new Event('input', { bubbles: true }));
         }
     });
 }
