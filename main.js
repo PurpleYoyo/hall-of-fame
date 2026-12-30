@@ -73,8 +73,6 @@ TYPES.forEach(type => {
     });
 });
 
-document.getElementById('casual').addEventListener('input', () => buildHofTable());
-
 function formatSpriteName(pokemon) { // To be used for specific special cases.
     if (pokemon.includes('Eevee')) {
         return 'eevee';
