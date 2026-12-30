@@ -4,9 +4,7 @@ fetch('data.json')
 .then(res => res.json())
 .then(data => {
     hofData = data;
-});
 
-window.addEventListener('load', () => {
     readURI();
 });
 
