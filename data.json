@@ -37,7 +37,7 @@
                 "deaths": 18
             }
         ],
-        "casual": [
+        "casual_playthroughs": [
             {
                 "version": "1.0",
                 "player": "Purkat",
@@ -268,7 +268,7 @@
                 }
             }
         ],
-        "casual": [
+        "casual_playthroughs": [
             {
                 "version": "1.0",
                 "player": "Purkat",
@@ -307,7 +307,7 @@
     },
     "ultra_small_sun": {
         "hardcore_nuzlockes": [],
-        "casual": [
+        "casual_playthroughs": [
             {
                 "version": "0.0",
                 "player": "Purkat",
@@ -391,6 +391,6 @@
                 "notes": "Development run"
             }
         ],
-        "casual": []
+        "casual_playthroughs": []
     }
 }

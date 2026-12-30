@@ -8,27 +8,38 @@ fetch('data.json')
     readURI();
 });
 
+const GAMES = [
+    'little_emerald',
+    'mini_moon',
+    'ultra_small_sun',
+    'firered_omega_lowercase',
+];
+
+const TYPES = [
+    'hardcore_nuzlockes',
+    'casual_playthroughs',
+];
+
 function readURI() {
     const params = new URLSearchParams(window.location.search);
 
     const game = params.get('game');
-    ['little_emerald', 'mini_moon', 'ultra_small_sun', 'firered_omega_lowercase'].forEach(id => {
+    GAMES.forEach(id => {
         if (game === id) {
             const radio = document.getElementById(id);
             radio.checked = true;
-            console.log(hofData);
+            
             buildHofTable();
-            //radio.dispatchEvent(new Event('input', { bubbles: true }));
         }
     });
 
     const type = params.get('type');
-    ['hardcore_nuzlockes', 'casual'].forEach(id => {
+    TYPES.forEach(id => {
         if (type === id) {
             const radio = document.getElementById(id);
             radio.checked = true;
+
             buildHofTable();
-            //radio.dispatchEvent(new Event('input', { bubbles: true }));
         }
     });
 }
@@ -42,12 +53,26 @@ document.getElementById('extra-toggle').addEventListener('click', () => {
     btn.classList.toggle('clicked', extraColumns);
 });
 
-document.getElementById('little_emerald').addEventListener('input', () => buildHofTable());
-document.getElementById('mini_moon').addEventListener('input', () => buildHofTable());
-document.getElementById('ultra_small_sun').addEventListener('input', () => buildHofTable());
-document.getElementById('firered_omega_lowercase').addEventListener('input', () => buildHofTable());
+GAMES.forEach(game => {
+    document.getElementById(game).addEventListener('input', () => {
+        const params = new URLSearchParams(window.location.search);
+        params.set('game', game);
+        window.location.search = params;
 
-document.getElementById('hardcore_nuzlockes').addEventListener('input', () => buildHofTable());
+        buildHofTable();
+    });
+});
+
+TYPES.forEach(type => {
+    document.getElementById(type).addEventListener('input', () => {
+        const params = new URLSearchParams(window.location.search);
+        params.set('type', type);
+        window.location.search = params;
+
+        buildHofTable();
+    });
+});
+
 document.getElementById('casual').addEventListener('input', () => buildHofTable());
 
 function formatSpriteName(pokemon) { // To be used for specific special cases.
@@ -115,7 +140,7 @@ const gameSchemas = {
             { key: 'notes', label: 'Notes', group: 'extra' },
             { key: 'watch', label: 'Watch', group: 'extra' },
         ],
-        casual: [
+        casual_playthroughs: [
             { key: 'player', label: 'Player', group: 'main' },
             { key: 'version', label: 'Version', group: 'main' },
             { key: 'date', label: 'Date', group: 'main' },
@@ -139,7 +164,7 @@ const gameSchemas = {
             { key: 'notes', label: 'Notes', group: 'extra' },
             { key: 'watch', label: 'Watch', group: 'extra' },
         ],
-        casual: [
+        casual_playthroughs: [
             { key: 'player', label: 'Player', group: 'main' },
             { key: 'version', label: 'Version', group: 'main' },
             { key: 'date', label: 'Date', group: 'main' },
@@ -160,7 +185,7 @@ const gameSchemas = {
             { key: 'notes', label: 'Notes', group: 'extra' },
             { key: 'watch', label: 'Watch', group: 'extra' },
         ],
-        casual: [
+        casual_playthroughs: [
             { key: 'player', label: 'Player', group: 'main' },
             { key: 'version', label: 'Version', group: 'main' },
             { key: 'date', label: 'Date', group: 'main' },
@@ -181,7 +206,7 @@ const gameSchemas = {
             { key: 'notes', label: 'Notes', group: 'extra' },
             { key: 'watch', label: 'Watch', group: 'extra' },
         ],
-        casual: [
+        casual_playthroughs: [
             { key: 'player', label: 'Player', group: 'main' },
             { key: 'version', label: 'Version', group: 'main' },
             { key: 'date', label: 'Date', group: 'main' },
