@@ -6,6 +6,32 @@ fetch('data.json')
     hofData = data;
 });
 
+window.addEventListener('hashChange', () => {
+    readURI();
+});
+
+function readURI() {
+    const params = new URLSearchParams(window.location.hash.substring(1));
+
+    const game = params.get('game');
+    ['little_emerald', 'mini_moon', 'ultra_small_sun', 'firered_omega_lowercase'].forEach(id => {
+        if (game === id) {
+            const radio = document.getElementById(id);
+            radio.checked = true;
+            radio.dispatchEvent(new Event('input', { bubbles: true }));
+        }
+    });
+
+    const type = params.get('type');
+    ['hardcore_nuzlockes', 'casual'].forEach(id => {
+        if (type === id) {
+            const radio = document.getElementById(id);
+            radio.checked = true;
+            radio.dispatchEvent(new Event('input', { bubbles: true }));
+        }
+    });
+}
+
 let extraColumns = false;
 const btn = document.getElementById('extra-toggle');
 document.getElementById('extra-toggle').addEventListener('click', () => {
