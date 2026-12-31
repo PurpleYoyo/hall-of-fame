@@ -277,7 +277,6 @@
                 },
                 "mvp": {
                     "pokemon": "Zygarde",
-                    "bounty": true,
                     "sprite_override": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0718/0001/0001/Normal.png",
                     "pokedex": "0718",
                     "form_index": "9"
