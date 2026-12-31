@@ -266,6 +266,53 @@
                     "name": "Boss Battles Playlist",
                     "link": "https://www.youtube.com/playlist?list=PLCUZ6bCWZ9R1-_0TsQ6baktXDNXAEwkgD"
                 }
+            },
+            {
+                "version": "1.3",
+                "player": "luducolo",
+                "date": "December 31, 2026",
+                "starter": {
+                    "pokemon": "Popplio",
+                    "pokedex": "0728"
+                },
+                "pokemon1": {
+                    "pokemon": "Zygarde",
+                    "bounty": true,
+                    "sprite_override": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0718/0001/0001/Normal.png",
+                    "pokedex": "0718"
+                },
+                "pokemon2": {
+                    "pokemon": "Pyukumuku",
+                    "pokedex": "0771"
+                },
+                "pokemon3": {
+                    "pokemon": "Gastly",
+                    "bounty": true,
+                    "sprite_override": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0092/0000/0001/Normal.png",
+                    "pokedex": "0092"
+                },
+                "pokemon4": {
+                    "pokemon": "Abra",
+                    "bounty": true,
+                    "pokedex": "0063"
+                },
+                "pokemon5": {
+                    "pokemon": "Geodude",
+                    "bounty": true,
+                    "sprite_override": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0074/0001/Normal.png",
+                    "pokedex": "0074"
+                },
+                "pokemon6": {
+                    "pokemon": "Minior",
+                    "sprite_override": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0774/0000/0001/Normal.png",
+                    "pokedex": "0774"
+                },
+                "deaths": 4,
+                "attempts": 1,
+                "watch": {
+                    "name": "Boss Battles Playlist",
+                    "link": "https://www.youtube.com/playlist?list=PLCUZ6bCWZ9R1-_0TsQ6baktXDNXAEwkgD"
+                }
             }
         ],
         "casual_playthroughs": [
