@@ -94,11 +94,10 @@ function getSprite(entry, style) {
             src = `https://raw.githubusercontent.com/PurpleYoyo/hall-of-fame/main/sprites/${sprite}.png`;
             break;
         case 'pmd':
+            const pokedex = entry.pokedex;
             src = `https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/${pokedex}/Normal.png`;
 
-            const pokedex = entry.pokedex;
             const formIndex = entry.form_index ?? 0;
-            
             link = `https://sprites.pmdcollab.org/#/${pokedex}?form=${formIndex}`;
             break;
         case 'plush':
