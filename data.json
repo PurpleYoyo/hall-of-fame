@@ -229,6 +229,10 @@
                     "pokemon": "Rowlet",
                     "pokedex": "0722"
                 },
+                "mvp": {
+                    "pokemon": "Shellder",
+                    "pokedex": "0090"
+                },
                 "pokemon1": {
                     "pokemon": "Minior",
                     "bounty": true,
