@@ -279,7 +279,8 @@
                     "pokemon": "Zygarde",
                     "bounty": true,
                     "sprite_override": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0718/0001/0001/Normal.png",
-                    "pokedex": "0718"
+                    "pokedex": "0718",
+                    "form_index": "9"
                 },
                 "pokemon2": {
                     "pokemon": "Pyukumuku",
@@ -289,7 +290,8 @@
                     "pokemon": "Gastly",
                     "bounty": true,
                     "sprite_override": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0092/0000/0001/Normal.png",
-                    "pokedex": "0092"
+                    "pokedex": "0092",
+                    "form_index": "3"
                 },
                 "pokemon4": {
                     "pokemon": "Abra",
@@ -300,12 +302,14 @@
                     "pokemon": "Geodude",
                     "bounty": true,
                     "sprite_override": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0074/0001/Normal.png",
-                    "pokedex": "0074"
+                    "pokedex": "0074",
+                    "form_index": "1"
                 },
                 "pokemon6": {
                     "pokemon": "Minior",
                     "sprite_override": "https://raw.githubusercontent.com/PMDCollab/SpriteCollab/master/portrait/0774/0000/0001/Normal.png",
-                    "pokedex": "0774"
+                    "pokedex": "0774",
+                    "form_index": "8"
                 },
                 "deaths": 4,
                 "attempts": 1,
